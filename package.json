@@ -1,0 +1,55 @@
+{
+  "name": "@pametan/modulus-check-uk",
+  "version": "0.1.0",
+  "description": "Validate UK sort code + account number combinations against the official Pay.UK / VocaLink modulus-checking rules.",
+  "keywords": [
+    "uk",
+    "sort-code",
+    "account-number",
+    "modulus-check",
+    "vocalink",
+    "payuk",
+    "bacs",
+    "payments",
+    "fintech",
+    "validation"
+  ],
+  "homepage": "https://github.com/pametan/modulus-check-uk#readme",
+  "bugs": {
+    "url": "https://github.com/pametan/modulus-check-uk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pametan/modulus-check-uk.git"
+  },
+  "license": "MIT",
+  "author": "Pametan",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:data": "node scripts/build-data.mjs",
+    "build": "npm run build:data && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  }
+}
