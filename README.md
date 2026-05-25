@@ -35,7 +35,7 @@ vectors.
 npm install @pametan/modulus-check
 ```
 
-Requires Node 18+. Ships ESM with bundled type declarations.
+Requires Node 24+. Ships ESM with bundled type declarations.
 
 ## Usage
 

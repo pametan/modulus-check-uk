@@ -21,8 +21,8 @@ npm test
 - Keep the public API small and tree-shakeable. New behaviour should be an
   explicit, separately importable function rather than an option flag where
   possible.
-- Run `npm run typecheck` and `npm test` before opening a PR. CI runs both on
-  Node 20 and 22.
+- Run `npm run typecheck` and `npm test` before opening a PR. CI runs on
+  Node 24.
 
 ## Reporting issues
 

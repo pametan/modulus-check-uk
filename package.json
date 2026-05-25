@@ -38,7 +38,7 @@
     "data"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   },
   "scripts": {
     "build:data": "node scripts/build-data.mjs",
@@ -48,7 +48,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@types/node": "^20.19.41",
+    "@types/node": "^24.0.0",
     "tsx": "^4.22.3",
     "typescript": "^5.9.3"
   }
